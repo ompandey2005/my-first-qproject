@@ -1,0 +1,115 @@
+.org{
+    height: 9vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+.main{
+    height: 50px;
+    width: 100%;
+    border: 2px solid cyan;
+    display: flex;
+    align-items: center;
+}
+.fin{
+    height: 40px;
+    width: 100px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle{
+    height: 40px;
+    width: 40px;
+    border: 2px solid cyan;
+    border-radius: 50%;
+}
+.sin{
+    height: 40px;
+    width: 400px;
+    margin-left: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30%;
+}
+
+.img{
+     height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+.cnt{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+.card{
+    height: 350px;
+    width: 350px;
+    border: 2px solid red;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.lap{
+     height: 150px;
+    width: 200px;
+    
+}
+
+.fot{
+    height: 50vh;
+    width: 100vw;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+
+}
+
+.iner{
+    height: 300px;
+    width: 300px;
+    
+
+}
+.bot{
+    height: 150px;
+    width: 100vw;
+    
+    text-align: center;
+}
+.pho{
+    height: 89px;
+    width: 300px;
+    
+}
+.me{
+    height: 89px;
+    width: 250px;
+
+}
+.oki{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.oki2{
+    display: flex;
+    text-align: center;
+}
+
+.im{
+    width: 60px;
+}
